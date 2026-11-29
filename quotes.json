@@ -489,12 +489,174 @@
       "source": "I Want That Flight",
       "status": "no-results",
       "quotes": []
+    },
+    {
+      "date": "2026-11-29",
+      "checkedAt": "2026-11-29T01:16:56.760096+00:00",
+      "source": "I Want That Flight",
+      "status": "success",
+      "quotes": [
+        {
+          "date": "2026-11-29",
+          "airline": "Virgin Australia",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 486.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Jetstar + Scoot",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 548.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Jetstar + Batik Air Malaysia",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 563.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air Malaysia",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 597.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air Malaysia + Scoot",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 625.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air + Jetstar",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 636.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air + Scoot",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 666.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air Malaysia + Virgin Australia",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 669.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air + Batik Air Malaysia",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 672.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 715.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Jetstar + Qantas",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 726.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Jetstar + Batik Air Malaysia + Virgin Australia",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 763.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air Malaysia + Qantas",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 790.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-11-29",
+          "airline": "Batik Air Malaysia + Singapore Airlines",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-23",
+          "price": 884.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=23/May/2027&po=all"
+        }
+      ]
     }
   ],
   "lastAttempt": {
-    "date": "2026-11-28",
-    "checkedAt": "2026-11-28T02:41:40.938618+00:00",
+    "date": "2026-11-29",
+    "checkedAt": "2026-11-29T01:16:56.760096+00:00",
     "source": "I Want That Flight",
-    "status": "no-results"
+    "status": "success"
   }
 }
