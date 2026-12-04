@@ -279,17 +279,24 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  max-width: 100%;
   min-height: 44px;
-  padding: 0 1.8em;
+  /*
+   * The label sits on two lines (broken in the markup). Each line ends in one
+   * letter-space of tracking, so the left padding carries that much extra to
+   * keep both lines optically centred.
+   */
+  padding: 0.6em 1.6em 0.6em calc(1.6em + 0.12em);
   border: 1px solid #fbf8f1;
   border-radius: 999px;
   background: rgb(251 248 241 / 10%);
   box-shadow: inset 0 0 0 1px rgb(251 248 241 / 14%);
   color: #fbf8f1;
   font-weight: 500;
-  letter-spacing: 0.15em;
-  text-indent: 0.15em;
-  white-space: nowrap;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  text-align: center;
+  text-wrap: balance;
   -webkit-tap-highlight-color: transparent;
   transition:
     background-color var(--invite-soft) var(--invite-ease-out),
@@ -362,7 +369,13 @@
 }
 
 .invite-noscript .invite-btn {
+  max-width: 100%;
   margin: 10px 0 6px;
+  /* The website link's label wraps to two balanced lines on a phone; give them room inside the pill. */
+  padding: 10px 24px 10px calc(24px + 0.2em);
+  line-height: 1.5;
+  text-indent: 0;
+  text-wrap: balance;
 }
 
 .invite-noscript-note {
