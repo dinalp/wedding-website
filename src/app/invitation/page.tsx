@@ -89,7 +89,7 @@ export default function InvitationPage() {
           </p>
           <p>
             <Link href="/" className="invite-caps invite-btn">
-              RSVP on our website
+              Have a look at more details on our website
             </Link>
           </p>
           <p className="invite-italic invite-noscript-note">

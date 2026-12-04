@@ -180,7 +180,10 @@ export function DetailsCard({
 
         <motion.div style={{ marginTop: "3.4cqw" }} variants={item}>
           <Link href="/" className="invite-caps invite-rsvp" style={{ fontSize: "max(11px, 3.4cqw)" }}>
-            RSVP on our website
+            <span>
+              Have a look at more <br />
+              details on our website
+            </span>
           </Link>
         </motion.div>
 
