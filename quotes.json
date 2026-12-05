@@ -879,12 +879,64 @@
       "source": "I Want That Flight",
       "status": "no-results",
       "quotes": []
+    },
+    {
+      "date": "2026-12-05",
+      "checkedAt": "2026-12-05T02:27:16.466382+00:00",
+      "source": "I Want That Flight",
+      "status": "success",
+      "quotes": [
+        {
+          "date": "2026-12-05",
+          "airline": "Jetstar + Scoot",
+          "from": "SYD",
+          "depart": "2027-05-19",
+          "return": "2027-05-23",
+          "price": 527.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=19/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-12-05",
+          "airline": "Batik Air Malaysia + Scoot",
+          "from": "SYD",
+          "depart": "2027-05-19",
+          "return": "2027-05-23",
+          "price": 619.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=19/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-12-05",
+          "airline": "Virgin Australia",
+          "from": "SYD",
+          "depart": "2027-05-19",
+          "return": "2027-05-23",
+          "price": 642.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=19/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2026-12-05",
+          "airline": "Scoot",
+          "from": "SYD",
+          "depart": "2027-05-19",
+          "return": "2027-05-23",
+          "price": 698.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=19/May/2027&rd=23/May/2027&po=all"
+        }
+      ]
     }
   ],
   "lastAttempt": {
-    "date": "2026-12-04",
-    "checkedAt": "2026-12-03T20:33:37.507762+00:00",
+    "date": "2026-12-05",
+    "checkedAt": "2026-12-05T02:27:16.466382+00:00",
     "source": "I Want That Flight",
-    "status": "no-results"
+    "status": "success"
   }
 }
