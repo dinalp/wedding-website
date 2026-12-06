@@ -931,12 +931,19 @@
           "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=19/May/2027&rd=23/May/2027&po=all"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "checkedAt": "2026-12-06T01:41:51.880035+00:00",
+      "source": "I Want That Flight",
+      "status": "no-results",
+      "quotes": []
     }
   ],
   "lastAttempt": {
-    "date": "2026-12-05",
-    "checkedAt": "2026-12-05T02:27:16.466382+00:00",
+    "date": "2026-12-06",
+    "checkedAt": "2026-12-06T01:41:51.880035+00:00",
     "source": "I Want That Flight",
-    "status": "success"
+    "status": "no-results"
   }
 }
