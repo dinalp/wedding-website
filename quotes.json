@@ -952,12 +952,42 @@
       "source": "I Want That Flight",
       "status": "no-results",
       "quotes": []
+    },
+    {
+      "date": "2026-12-09",
+      "checkedAt": "2026-12-09T04:48:02.200424+00:00",
+      "source": "I Want That Flight",
+      "status": "success",
+      "quotes": [
+        {
+          "date": "2026-12-09",
+          "airline": "Batik Air Malaysia + Scoot",
+          "from": "SYD",
+          "depart": "2027-05-15",
+          "return": "2027-05-22",
+          "price": 603.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=15/May/2027&rd=22/May/2027&po=all"
+        },
+        {
+          "date": "2026-12-09",
+          "airline": "Scoot",
+          "from": "SYD",
+          "depart": "2027-05-15",
+          "return": "2027-05-22",
+          "price": 607.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=15/May/2027&rd=22/May/2027&po=all"
+        }
+      ]
     }
   ],
   "lastAttempt": {
-    "date": "2026-12-08",
-    "checkedAt": "2026-12-08T06:45:42.731478+00:00",
+    "date": "2026-12-09",
+    "checkedAt": "2026-12-09T04:48:02.200424+00:00",
     "source": "I Want That Flight",
-    "status": "no-results"
+    "status": "success"
   }
 }
