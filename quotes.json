@@ -982,11 +982,52 @@
           "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=15/May/2027&rd=22/May/2027&po=all"
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "checkedAt": "2026-12-10T08:50:53.332992+00:00",
+      "source": "I Want That Flight",
+      "status": "success",
+      "quotes": [
+        {
+          "date": "2026-12-10",
+          "airline": "Jetstar + Scoot",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-22",
+          "price": 548.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=22/May/2027&po=all"
+        },
+        {
+          "date": "2026-12-10",
+          "airline": "Scoot",
+          "from": "SYD",
+          "depart": "2027-05-16",
+          "return": "2027-05-22",
+          "price": 570.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=16/May/2027&rd=22/May/2027&po=all"
+        },
+        {
+          "date": "2026-12-10",
+          "airline": "Scoot",
+          "from": "SYD",
+          "depart": "2027-05-15",
+          "return": "2027-05-23",
+          "price": 616.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=15/May/2027&rd=23/May/2027&po=all"
+        }
+      ]
     }
   ],
   "lastAttempt": {
-    "date": "2026-12-09",
-    "checkedAt": "2026-12-09T04:48:02.200424+00:00",
+    "date": "2026-12-10",
+    "checkedAt": "2026-12-10T08:50:53.332992+00:00",
     "source": "I Want That Flight",
     "status": "success"
   }
