@@ -1227,11 +1227,18 @@
       "source": "I Want That Flight",
       "status": "no-results",
       "quotes": []
+    },
+    {
+      "date": "2026-12-25",
+      "checkedAt": "2026-12-25T00:15:50.197439+00:00",
+      "source": "I Want That Flight",
+      "status": "no-results",
+      "quotes": []
     }
   ],
   "lastAttempt": {
-    "date": "2026-12-24",
-    "checkedAt": "2026-12-24T00:22:54.895083+00:00",
+    "date": "2026-12-25",
+    "checkedAt": "2026-12-25T00:15:50.197439+00:00",
     "source": "I Want That Flight",
     "status": "no-results"
   }
