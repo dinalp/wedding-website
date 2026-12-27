@@ -1381,11 +1381,18 @@
       "source": "I Want That Flight",
       "status": "no-results",
       "quotes": []
+    },
+    {
+      "date": "2026-12-28",
+      "checkedAt": "2026-12-27T23:56:03.530307+00:00",
+      "source": "I Want That Flight",
+      "status": "no-results",
+      "quotes": []
     }
   ],
   "lastAttempt": {
-    "date": "2026-12-27",
-    "checkedAt": "2026-12-26T23:40:53.410283+00:00",
+    "date": "2026-12-28",
+    "checkedAt": "2026-12-27T23:56:03.530307+00:00",
     "source": "I Want That Flight",
     "status": "no-results"
   }
