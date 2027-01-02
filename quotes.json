@@ -1451,12 +1451,42 @@
       "source": "I Want That Flight",
       "status": "no-results",
       "quotes": []
+    },
+    {
+      "date": "2027-01-02",
+      "checkedAt": "2027-01-02T01:13:07.512953+00:00",
+      "source": "I Want That Flight",
+      "status": "success",
+      "quotes": [
+        {
+          "date": "2027-01-02",
+          "airline": "Virgin Australia",
+          "from": "SYD",
+          "depart": "2027-05-19",
+          "return": "2027-05-23",
+          "price": 619.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=19/May/2027&rd=23/May/2027&po=all"
+        },
+        {
+          "date": "2027-01-02",
+          "airline": "Scoot",
+          "from": "SYD",
+          "depart": "2027-05-19",
+          "return": "2027-05-23",
+          "price": 649.0,
+          "stops": null,
+          "details": "I Want That Flight \u00b7 Published searches from the last 24 hours; current price may differ. Stops and baggage unconfirmed.",
+          "link": "https://fly.iwantthatflight.com.au/flight.ashx?oc=SYD&dc=DPS&dd=19/May/2027&rd=23/May/2027&po=all"
+        }
+      ]
     }
   ],
   "lastAttempt": {
-    "date": "2027-01-01",
-    "checkedAt": "2027-01-01T01:24:35.201653+00:00",
+    "date": "2027-01-02",
+    "checkedAt": "2027-01-02T01:13:07.512953+00:00",
     "source": "I Want That Flight",
-    "status": "no-results"
+    "status": "success"
   }
 }
